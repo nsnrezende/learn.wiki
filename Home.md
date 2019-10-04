@@ -1,2 +1,2 @@
 Conhecimentos:
->> [Linux](https://guides.github.com/activities/hello-world/)
+>> [Linux - Principais Comandos](https://github.com/nsnrezende/learn/wiki/Linux---Principais-Comandos)
